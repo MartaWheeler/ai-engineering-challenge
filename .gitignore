@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+*.env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Package config (from your pyvenv.cfg / bin / lib / include folders)
+pyvenv.cfg
+bin/
+include/
+lib/
+share/
+
+# OS / editor
+.DS_Store
+.vscode/settings.json
+
+# Gradio cache
+.gradio/
